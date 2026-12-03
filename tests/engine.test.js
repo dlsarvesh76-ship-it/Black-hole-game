@@ -299,7 +299,7 @@ describe('LevelCompletePopup Button Wiring', () => {
             score: 1200,
             completionTime: 25,
             nextLevel: { id: 'level-002', name: 'Black Hole Survival' },
-            onNextLevel: () => {
+             onNextLevel: () => {
                 nextClicks += 1;
             },
             onReplay: () => {
